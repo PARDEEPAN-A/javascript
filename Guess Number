@@ -1,0 +1,27 @@
+<h3>guess number</h3>
+<input id="number">
+<button onclick=" change()"> change </button>
+<p id="result" >result </p>
+<p id="score">score=10</p>
+<script>
+var guessnumber=document.getElementById("number")
+var results=document.getElementById("result")
+var score=document.getElementById("score")
+var randomnumber=Math.floor(Math.random()*10)+1
+var totalscore=10
+function change(){
+    var enternumber=guessnumber.value
+    if(randomnumber==enternumber){
+        console.log("right")
+        result.textContent="right"
+        alert("you won this page")
+    }
+    else{
+        totalscore=totalscore-1
+        score.textContent="score"+totalscore
+        console.log("wrong")
+        result.textContent="wrong"
+    }
+}
+</script>
+ 
